@@ -8,6 +8,13 @@
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-a78bfa"></a>
 </p>
 
+> [!WARNING]
+> **Deprecated (December 2026), no longer maintained.** Mastra now covers this natively: a Workspace over an S3
+> bucket ([`S3Filesystem`](https://mastra.ai/reference/workspace/s3-filesystem), `@mastra/s3`) for the files, and Mastra
+> Knowledge for what each document says, with keyword and semantic search. The WhatsApp pass and file inbox moved to
+> [`@pitolabs/agent-whatsapp`](https://github.com/pitolabs/agent-whatsapp) 0.2.0. The package stays on npm, marked
+> deprecated; this repository is archived.
+
 # 👋 Welcome to agent-docs
 
 Give your AI agent a **filing cabinet with a memory**. People send it PDFs, photos and office documents in a chat; the
